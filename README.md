@@ -26,3 +26,28 @@ Schema Validation (Pydantic)
 MongoDB Storage
     ↓
 REST API (FastAPI)
+
+
+bank-ocr-project/
+│
+├── data/
+│   ├── demo_input/          # Sample PDFs / images
+│   ├── demo_output/         # Extracted JSON / CSV
+│
+├── scripts/
+│   ├── generate_sample_pdf.py
+│   └── run_demo.py
+│
+├── src/
+│   ├── config.py
+│   ├── pdf_loader.py
+│   ├── image_preprocess.py
+│   ├── ocr_engine.py
+│   ├── parser.py
+│   ├── schema.py
+│   ├── db.py
+│   └── api.py
+│
+├── requirements.txt
+└── README.md
+
